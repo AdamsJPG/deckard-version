@@ -1,5 +1,5 @@
 {
-  "version": "1.14.1",
-  "releaseUrl": "https://github.com/JonasFintech/Deckard/releases/tag/v1.14.1",
-  "notes": "# Deckard 1.14.1 - a new update sound\r\n\r\n## What is new\r\n\r\n- Julian requested the new version sound to be changed. The sound that plays when Deckard finds a newer version is now a different, shorter one.\r\n\r\n## Things to know\r\n\r\n- **Nothing else changes.** Every other tool works as it did in 1.14.0."
+  "version": "1.14.2",
+  "releaseUrl": "https://github.com/JonasFintech/Deckard/releases/tag/v1.14.2",
+  "notes": "# Deckard 1.14.2 - release check\r\n\r\n## What is new\r\n\r\n- Nothing changes"
 }
